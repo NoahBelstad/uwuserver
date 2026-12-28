@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "uwuserver",
+	"version": "${version}",
+	"name": "UwuServer",
+	"description": "",
+	"authors": [
+		"Noah Belstad"
+	],
+	"license": "MIT",
+	"icon": "assets/uwuserver/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.noahbelstad.uwuserver.UwuServer"
+		],
+		"client": [
+			"com.noahbelstad.uwuserver.client.UwuServerClient"
+		]
+	},
+	"mixins": [
+		"uwuserver.mixins.json",
+		{
+			"config": "uwuserver.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
